@@ -1,0 +1,10 @@
+# Secrets & local environments
+.env
+.venv/
+
+# Generated checkpoints, media, and benchmark reports
+*.pt
+*.mp4
+*.json
+
+__pycache__/
