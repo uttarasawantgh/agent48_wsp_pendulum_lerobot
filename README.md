@@ -22,6 +22,7 @@ All runs below use `Pendulum-v1`, `seed=42`, `cuda`, `10` evaluation episodes (`
 
 - **Prior WSP Foundation:** Supported by concepts and prototyping from [`uttarasawantgh/vultr_code_wsp_repo`](https://github.com/uttarasawantgh/vultr_code_wsp_repo).
 - **Development Assistance:** Experiment analysis, benchmark structuring, and documentation drafting assisted by Gemini.
+- **Video Presentation:** https://youtu.be/7iri21Tmi58
 
 ## Running the Benchmarks
 
